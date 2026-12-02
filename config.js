@@ -52,33 +52,33 @@ const CONFIG = {
   /* ---------- Photos (Gift 1) ---------- */
   photos: {
     polaroids: [
-      { src: "assets/photos/photo-1.svg", caption: "memories with you" },
-      { src: "assets/photos/photo-2.svg", caption: "us, in frames" },
-      { src: "assets/photos/photo-3.svg", caption: "my favourite day" },
-      { src: "assets/photos/photo-4.svg", caption: "always us" },
+      { src: "assets/photos/memories.jpg", caption: "memories with you" },
+      { src: "assets/photos/us-in-frames.jpg", caption: "us, in frames" },
+      { src: "assets/photos/favourite-day.jpg", caption: "my favourite day" },
+      { src: "assets/photos/always-us.jpg", caption: "always us" },
     ],
     // Two photo-booth strips, 4 photos each
     strips: [
       [
-        "assets/photos/photo-5.svg",
-        "assets/photos/photo-6.svg",
-        "assets/photos/photo-7.svg",
-        "assets/photos/photo-8.svg",
+        "assets/photos/strip-1.jpg",
+        "assets/photos/strip-2.jpg",
+        "assets/photos/strip-3.jpg",
+        "assets/photos/strip-4.jpg",
       ],
       [
-        "assets/photos/photo-3.svg",
-        "assets/photos/photo-1.svg",
-        "assets/photos/photo-4.svg",
-        "assets/photos/photo-2.svg",
+        "assets/photos/strip-5.jpg",
+        "assets/photos/strip-6.jpg",
+        "assets/photos/strip-7.jpg",
+        "assets/photos/strip-8.jpg",
       ],
     ],
   },
 
   /* ---------- Little Surprises carousel ---------- */
   surprises: [
-    { image: "assets/photos/surprise-1.svg", caption: "flowers, because you deserve them 🌷" },
-    { image: "assets/photos/surprise-2.svg", caption: "one coffee date, my treat ☕" },
-    { image: "assets/photos/surprise-3.svg", caption: "unlimited hugs, redeem anytime 🤗" },
+    { image: "assets/photos/surprise-flowers.jpg", caption: "flowers, because you deserve them 🌷" },
+    { image: "assets/photos/surprise-coffee.jpg", caption: "one coffee date, my treat ☕" },
+    { image: "assets/photos/surprise-hugs.jpg", caption: "unlimited hugs, redeem anytime 🤗" },
   ],
 
   /* ---------- Songs ----------
@@ -94,8 +94,8 @@ const CONFIG = {
       title: "Janay",
       artist: "Harris Saeed",
       cover: "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02873aad4b90f60c22484ec5a3",
-      spotifyId: "012VlQJvQqyo9DoYiNfJoE",
-      src: "",
+      spotifyId: "",
+      src: "assets/music/Harris Saeed - Janay.m4a",
       youtubeId: "",
     },
   ],
