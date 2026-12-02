@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBD3DF">
+  <meta name="robots" content="noindex">
+  <title>For you 💗</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💗%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Fredoka:wght@500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600;1,700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="blush">
+  <!-- Themed background + slow drifting sparkles (filled by app.js) -->
+  <div class="bg" aria-hidden="true"></div>
+  <div class="ambient" id="ambient" aria-hidden="true"></div>
+
+  <!-- Every screen is a <section> rendered here from config.js; one is visible at a time -->
+  <main id="app" aria-live="polite"></main>
+
+  <!-- Floating mini-player (appears once a song starts) -->
+  <button type="button" class="mini" id="mini" hidden>
+    <span class="mini-icon" aria-hidden="true">▶</span><span class="mini-title"></span>
+  </button>
+
+  <!-- Balloon message -->
+  <div class="overlay" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <p class="modal-label" id="modal-label"></p>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <p class="modal-text" id="modal-text"></p>
+      <p class="modal-sign" id="modal-sign"></p>
+      <button type="button" class="btn btn-next" id="modal-ok" data-burst></button>
+    </div>
+  </div>
+
+  <!-- Photo lightbox -->
+  <div class="overlay lightbox" id="lightbox" hidden>
+    <div class="lightbox-inner" role="dialog" aria-modal="true" aria-label="Photo">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">✕</button>
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-cap"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+  <div class="wash" id="wash" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <noscript><p style="padding:2rem;text-align:center">This little gift needs JavaScript to open 💗</p></noscript>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
